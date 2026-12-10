@@ -1,0 +1,18 @@
+[gd_scene format=3 uid="uid://87dxf1to37c4"]
+
+[ext_resource type="Texture2D" uid="uid://swjgxa24m8nt" path="res://imagenes/31 sin título_20261125131610.PNG" id="1_45ooj"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_tgyps"]
+size = Vector2(1322.561, 197.23743)
+
+[node name="Plataforma_Corta" type="Node2D" unique_id=381236812]
+
+[node name="31SinTítulo20261125131610" type="Sprite2D" parent="." unique_id=820210242]
+scale = Vector2(0.21927154, 0.21801136)
+texture = ExtResource("1_45ooj")
+
+[node name="Area2D" type="Area2D" parent="31SinTítulo20261125131610" unique_id=1152532753]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="31SinTítulo20261125131610/Area2D" unique_id=1828877564]
+position = Vector2(31.92388, -25.228045)
+shape = SubResource("RectangleShape2D_tgyps")

@@ -1,0 +1,79 @@
+[gd_scene format=3 uid="uid://b34n5vbr86mmp"]
+
+[ext_resource type="Texture2D" uid="uid://bqypk2f0ul7mv" path="res://imagenes/38 sin título_20261125132601.PNG" id="1_gnf1b"]
+[ext_resource type="PackedScene" uid="uid://chdhchv7wccd4" path="res://Objetos/plataforma_de.tscn" id="2_ijush"]
+[ext_resource type="PackedScene" uid="uid://drr8l8hjr1e00" path="res://Objetos/plataforma_alta.tscn" id="3_hpks4"]
+[ext_resource type="PackedScene" uid="uid://cn67g3x83na2y" path="res://Objetos/plataforma_iz.tscn" id="4_rhy5s"]
+[ext_resource type="PackedScene" uid="uid://l1is8jgte731" path="res://Objetos/plataforma.tscn" id="5_yx6ie"]
+[ext_resource type="PackedScene" uid="uid://dwwjrlllo7dl4" path="res://Objetos/puerta_cerrada.tscn" id="6_ssm0c"]
+[ext_resource type="PackedScene" uid="uid://iayxdpdngso8" path="res://Objetos/monitor.tscn" id="7_4r1lh"]
+[ext_resource type="PackedScene" uid="uid://b56568dfgawe4" path="res://Objetos/gema.tscn" id="8_5drqo"]
+[ext_resource type="PackedScene" uid="uid://b3a1xf3gq7ll5" path="res://Personajes/liam.tscn" id="9_m401e"]
+[ext_resource type="PackedScene" uid="uid://cu850ai46dxuu" path="res://Objetos/caja.tscn" id="10_5drqo"]
+
+[node name="Nivel1" type="Node2D" unique_id=1500753051]
+
+[node name="Fondo" type="Sprite2D" parent="." unique_id=1272198953]
+position = Vector2(578, 324)
+scale = Vector2(0.5673828, 0.42187503)
+texture = ExtResource("1_gnf1b")
+
+[node name="Plataforma_De2" parent="." unique_id=300200767 instance=ExtResource("2_ijush")]
+position = Vector2(780.99994, 643)
+scale = Vector2(0.5846856, 0.5846856)
+
+[node name="Plataforma_De" parent="." unique_id=1915986174 instance=ExtResource("2_ijush")]
+position = Vector2(1079, 545)
+scale = Vector2(0.665901, 0.665901)
+
+[node name="Plataforma_alta" parent="." unique_id=2034738035 instance=ExtResource("3_hpks4")]
+position = Vector2(559, 555)
+scale = Vector2(1.1732756, 1.1732756)
+
+[node name="PlataformaIz" parent="." unique_id=867222633 instance=ExtResource("4_rhy5s")]
+position = Vector2(170, 570)
+scale = Vector2(0.71463275, 0.71463275)
+
+[node name="Plataforma" parent="." unique_id=86404564 instance=ExtResource("5_yx6ie")]
+position = Vector2(742, 408.00003)
+scale = Vector2(0.4292001, 0.4292001)
+
+[node name="Plataforma_alta2" parent="." unique_id=537038169 instance=ExtResource("3_hpks4")]
+position = Vector2(941.00006, 443)
+scale = Vector2(0.5929067, 0.5929067)
+
+[node name="PuertaCerrada" parent="." unique_id=268341444 instance=ExtResource("6_ssm0c")]
+position = Vector2(1088.0001, 406.00003)
+scale = Vector2(0.66684276, 0.66684276)
+
+[node name="Monitor" parent="." unique_id=1587738585 instance=ExtResource("7_4r1lh")]
+position = Vector2(165.00002, 450.00003)
+scale = Vector2(0.3896308, 0.3896308)
+
+[node name="Gema" parent="." unique_id=505061935 instance=ExtResource("8_5drqo")]
+position = Vector2(568, 439)
+scale = Vector2(0.1616976, 0.15069398)
+
+[node name="Gema2" parent="." unique_id=894387738 instance=ExtResource("8_5drqo")]
+position = Vector2(746, 344.99997)
+scale = Vector2(0.1616976, 0.15069398)
+
+[node name="Gema3" parent="." unique_id=736873615 instance=ExtResource("8_5drqo")]
+position = Vector2(847, 561)
+scale = Vector2(0.1616977, 0.15069407)
+
+[node name="Gema4" parent="." unique_id=6969811 instance=ExtResource("8_5drqo")]
+position = Vector2(946, 365)
+scale = Vector2(0.1616976, 0.15069398)
+
+[node name="Gema5" parent="." unique_id=1162628818 instance=ExtResource("8_5drqo")]
+position = Vector2(291, 475)
+scale = Vector2(0.1616976, 0.15069398)
+
+[node name="Liam" parent="." unique_id=2015636327 instance=ExtResource("9_m401e")]
+position = Vector2(38, 447)
+scale = Vector2(0.4813698, 0.4813698)
+
+[node name="Caja" parent="." unique_id=550186122 instance=ExtResource("10_5drqo")]
+position = Vector2(759, 565)
+scale = Vector2(0.118181944, 0.118181944)

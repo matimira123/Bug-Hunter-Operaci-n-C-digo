@@ -1,0 +1,17 @@
+[gd_scene format=3 uid="uid://b3a1xf3gq7ll5"]
+
+[ext_resource type="Texture2D" uid="uid://dpv8ijkjlfrli" path="res://imagenes/27 sin título_20261029175125.PNG" id="1_k00xr"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_tgyps"]
+size = Vector2(142, 265)
+
+[node name="Liam" type="Node2D" unique_id=2015636327]
+
+[node name="27SinTítulo20261029175125" type="Sprite2D" parent="." unique_id=153839987]
+texture = ExtResource("1_k00xr")
+
+[node name="Area2D" type="Area2D" parent="27SinTítulo20261029175125" unique_id=1552878650]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="27SinTítulo20261029175125/Area2D" unique_id=397814511]
+position = Vector2(4, 6.5)
+shape = SubResource("RectangleShape2D_tgyps")

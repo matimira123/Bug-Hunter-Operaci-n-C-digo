@@ -1,0 +1,19 @@
+[gd_scene format=3 uid="uid://cu850ai46dxuu"]
+
+[ext_resource type="Texture2D" uid="uid://b02g0b4maxj33" path="res://imagenes/27 sin título_20261030151047.PNG" id="1_21cwk"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_tgyps"]
+size = Vector2(485, 473)
+
+[node name="Caja" type="Node2D" unique_id=550186122]
+
+[node name="27SinTítulo20261030151047" type="Sprite2D" parent="." unique_id=2092921530]
+position = Vector2(-6, -1)
+texture = ExtResource("1_21cwk")
+
+[node name="Area2D" type="Area2D" parent="27SinTítulo20261030151047" unique_id=1999427916]
+position = Vector2(6, 1)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="27SinTítulo20261030151047/Area2D" unique_id=1473326559]
+position = Vector2(-12.5, 5.5)
+shape = SubResource("RectangleShape2D_tgyps")

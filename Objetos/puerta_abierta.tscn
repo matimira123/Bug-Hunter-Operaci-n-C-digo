@@ -1,0 +1,18 @@
+[gd_scene format=3 uid="uid://ckpj5cee441pt"]
+
+[ext_resource type="Texture2D" uid="uid://doipgaboqxr3l" path="res://imagenes/27 sin título_20261029174601.PNG" id="1_2v5j8"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_tgyps"]
+size = Vector2(215, 241)
+
+[node name="PuertaAbierta" type="Node2D" unique_id=736802448]
+
+[node name="27SinTítulo20261029174601" type="Sprite2D" parent="." unique_id=1347494459]
+texture = ExtResource("1_2v5j8")
+
+[node name="Area2D" type="Area2D" parent="27SinTítulo20261029174601" unique_id=1292904143]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="27SinTítulo20261029174601/Area2D" unique_id=1065448922]
+position = Vector2(-1, 0)
+shape = SubResource("RectangleShape2D_tgyps")
+debug_color = Color(0, 0.60249144, 0.6874283, 0.41960785)

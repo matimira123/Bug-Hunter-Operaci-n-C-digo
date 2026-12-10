@@ -1,0 +1,19 @@
+[gd_scene format=3 uid="uid://b0g6arlqliba4"]
+
+[ext_resource type="Texture2D" uid="uid://bkgfxbmgv15aj" path="res://imagenes/33 sin título_20261030201210.PNG" id="1_ovs6l"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_tgyps"]
+size = Vector2(1087.3217, 1429.343)
+
+[node name="Servidor" type="Node2D" unique_id=1381316841]
+
+[node name="33SinTítulo20261030201210" type="Sprite2D" parent="." unique_id=277014888]
+scale = Vector2(0.19589412, 0.19589412)
+texture = ExtResource("1_ovs6l")
+
+[node name="Area2D" type="Area2D" parent="33SinTítulo20261030201210" unique_id=1392945094]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="33SinTítulo20261030201210/Area2D" unique_id=1400789885]
+position = Vector2(-53.60041, 10.209561)
+scale = Vector2(1.0000005, 1.0000005)
+shape = SubResource("RectangleShape2D_tgyps")

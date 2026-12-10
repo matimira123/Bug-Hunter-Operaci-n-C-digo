@@ -1,0 +1,17 @@
+[gd_scene format=3 uid="uid://iayxdpdngso8"]
+
+[ext_resource type="Texture2D" uid="uid://twucy8y341sx" path="res://imagenes/27 sin título_20261029174944.PNG" id="1_7i0eh"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_tgyps"]
+size = Vector2(246, 281)
+
+[node name="Monitor" type="Node2D" unique_id=1587738585]
+
+[node name="27SinTítulo20261029174944" type="Sprite2D" parent="." unique_id=280443565]
+texture = ExtResource("1_7i0eh")
+
+[node name="Area2D" type="Area2D" parent="27SinTítulo20261029174944" unique_id=1048946789]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="27SinTítulo20261029174944/Area2D" unique_id=879977144]
+position = Vector2(-4, 3)
+shape = SubResource("RectangleShape2D_tgyps")

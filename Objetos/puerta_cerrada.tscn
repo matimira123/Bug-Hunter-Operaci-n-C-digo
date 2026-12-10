@@ -1,0 +1,17 @@
+[gd_scene format=3 uid="uid://dwwjrlllo7dl4"]
+
+[ext_resource type="Texture2D" uid="uid://0twvh4tdhnr7" path="res://imagenes/27 sin título_20261029174740.PNG" id="1_ff6lg"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_tgyps"]
+size = Vector2(216, 241)
+
+[node name="PuertaCerrada" type="Node2D" unique_id=268341444]
+
+[node name="27SinTítulo20261029174740" type="Sprite2D" parent="." unique_id=270448173]
+texture = ExtResource("1_ff6lg")
+
+[node name="Area2D" type="Area2D" parent="27SinTítulo20261029174740" unique_id=661479147]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="27SinTítulo20261029174740/Area2D" unique_id=1260353128]
+position = Vector2(0, 4)
+shape = SubResource("RectangleShape2D_tgyps")

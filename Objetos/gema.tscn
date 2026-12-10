@@ -1,0 +1,20 @@
+[gd_scene format=3 uid="uid://b56568dfgawe4"]
+
+[ext_resource type="Texture2D" uid="uid://dxn76by71q5tv" path="res://imagenes/27 sin título_20261021141347.PNG" id="1_da021"]
+
+[sub_resource type="CapsuleShape2D" id="CapsuleShape2D_tgyps"]
+radius = 125.0
+height = 402.0
+
+[node name="Gema" type="Node2D" unique_id=505061935]
+
+[node name="27SinTítulo20261021141347" type="Sprite2D" parent="." unique_id=891057470]
+scale = Vector2(0.43334958, 0.43294272)
+texture = ExtResource("1_da021")
+
+[node name="Area2D" type="Area2D" parent="27SinTítulo20261021141347" unique_id=1612539191]
+scale = Vector2(2.3076057, 2.3097744)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="27SinTítulo20261021141347/Area2D" unique_id=1989759000]
+position = Vector2(-7, 16)
+shape = SubResource("CapsuleShape2D_tgyps")
