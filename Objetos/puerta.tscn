@@ -1,0 +1,149 @@
+[gd_scene format=3 uid="uid://bp73veoqwhmc4"]
+
+[ext_resource type="Texture2D" uid="uid://cu5q5ylagu0ui" path="res://imagenes/puerta/puerta.png" id="1_334he"]
+[ext_resource type="Script" uid="uid://ceu1npjww4p2b" path="res://Scripts/puerta.gd" id="1_ji4p0"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_ji4p0"]
+atlas = ExtResource("1_334he")
+region = Rect2(1897, 0, 271, 724)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_6pdi6"]
+atlas = ExtResource("1_334he")
+region = Rect2(813, 0, 271, 724)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_gcjbs"]
+atlas = ExtResource("1_334he")
+region = Rect2(1084, 0, 271, 724)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_jl4hg"]
+atlas = ExtResource("1_334he")
+region = Rect2(1355, 0, 271, 724)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_a10l1"]
+atlas = ExtResource("1_334he")
+region = Rect2(1626, 0, 271, 724)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_ytjej"]
+atlas = ExtResource("1_334he")
+region = Rect2(1897, 0, 271, 724)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_heved"]
+atlas = ExtResource("1_334he")
+region = Rect2(0, 0, 271, 724)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_n3dj7"]
+atlas = ExtResource("1_334he")
+region = Rect2(542, 0, 271, 724)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_y3q73"]
+atlas = ExtResource("1_334he")
+region = Rect2(0, 0, 271, 724)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_r5irj"]
+atlas = ExtResource("1_334he")
+region = Rect2(271, 0, 271, 724)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_r03kx"]
+atlas = ExtResource("1_334he")
+region = Rect2(542, 0, 271, 724)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_tgyps"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_ji4p0")
+}],
+"loop": 1,
+"name": &"abierta",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_6pdi6")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_gcjbs")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_jl4hg")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_a10l1")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_ytjej")
+}],
+"loop": 0,
+"name": &"abriendo",
+"speed": 8.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_heved")
+}],
+"loop": 1,
+"name": &"bloqueada",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_n3dj7")
+}],
+"loop": 1,
+"name": &"desbloqueada",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_y3q73")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_r5irj")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_r03kx")
+}],
+"loop": 0,
+"name": &"desbloqueando",
+"speed": 4.0
+}]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_ji4p0"]
+size = Vector2(252, 285)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_ji4p0"]
+bg_color = Color(0.37598094, 0.5246703, 0.64612395, 1)
+border_width_left = 1
+border_width_top = 1
+border_width_right = 1
+border_width_bottom = 1
+border_color = Color(0, 0, 0, 1)
+corner_radius_top_left = 4
+corner_radius_top_right = 4
+corner_radius_bottom_right = 4
+corner_radius_bottom_left = 4
+anti_aliasing = false
+
+[node name="Puerta" type="Node2D" unique_id=357013666]
+script = ExtResource("1_ji4p0")
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=1066410104]
+texture_filter = 1
+sprite_frames = SubResource("SpriteFrames_tgyps")
+animation = &"bloqueada"
+
+[node name="Area2D" type="Area2D" parent="." unique_id=147978586]
+collision_layer = 0
+monitorable = false
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Area2D" unique_id=654170037]
+position = Vector2(8, -5.5)
+shape = SubResource("RectangleShape2D_ji4p0")
+
+[node name="Indicacion" type="Label" parent="." unique_id=342400328]
+offset_left = -92.0
+offset_top = -138.0
+offset_right = 1.0
+offset_bottom = -113.0
+theme_override_styles/normal = SubResource("StyleBoxFlat_ji4p0")
+text = "E para abrir"

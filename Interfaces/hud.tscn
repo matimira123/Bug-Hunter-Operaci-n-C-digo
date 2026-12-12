@@ -1,0 +1,155 @@
+[gd_scene format=3 uid="uid://0svm53ywoajg"]
+
+[ext_resource type="Script" uid="uid://df3c0mkfip3co" path="res://Scripts/hud.gd" id="1_iyidl"]
+[ext_resource type="Texture2D" uid="uid://buya7hfssgq5e" path="res://imagenes/27 sin título_20261029175139.PNG" id="1_keoer"]
+[ext_resource type="Texture2D" uid="uid://c62l417hmjue5" path="res://imagenes/Corazon_lleno.png" id="2_cg4nn"]
+[ext_resource type="Texture2D" uid="uid://dxn76by71q5tv" path="res://imagenes/27 sin título_20261021141347.PNG" id="3_cg4nn"]
+[ext_resource type="Texture2D" uid="uid://823rdehve64k" path="res://imagenes/Corazon_gris.png" id="3_yriyj"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_fso3w"]
+bg_color = Color(0.1254902, 0.1254902, 0.24313726, 1)
+border_width_left = 4
+border_width_top = 4
+border_width_right = 4
+border_width_bottom = 4
+border_color = Color(0.23137255, 0.23137255, 0.3764706, 1)
+corner_radius_top_left = 6
+corner_radius_top_right = 6
+corner_radius_bottom_right = 6
+corner_radius_bottom_left = 6
+anti_aliasing = false
+
+[node name="HUD" type="CanvasLayer" unique_id=93565997]
+script = ExtResource("1_iyidl")
+textura_corazon_lleno = ExtResource("2_cg4nn")
+textura_corazon_vacio = ExtResource("3_yriyj")
+
+[node name="Control" type="Control" parent="." unique_id=112377612]
+texture_filter = 1
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = -6.0
+offset_top = 37.0
+offset_right = -6.0
+offset_bottom = 37.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+
+[node name="PanelJugador" type="Panel" parent="Control" unique_id=61615271]
+layout_mode = 1
+anchors_preset = -1
+anchor_top = -0.052469134
+anchor_bottom = 0.026234567
+offset_right = 280.0
+offset_bottom = 90.0
+theme_override_styles/panel = SubResource("StyleBoxFlat_fso3w")
+metadata/_edit_use_anchors_ = true
+
+[node name="RetratoLiam" type="TextureRect" parent="Control/PanelJugador" unique_id=2097963553]
+layout_mode = 0
+offset_left = 6.0
+offset_top = 27.0
+offset_right = 232.0
+offset_bottom = 197.0
+scale = Vector2(0.43064442, 0.43064442)
+mouse_filter = 2
+texture = ExtResource("1_keoer")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="Vidas" type="HBoxContainer" parent="Control/PanelJugador" unique_id=1740964140]
+layout_mode = 0
+offset_left = 109.0
+offset_top = 7.0
+offset_right = 249.0
+offset_bottom = 47.0
+scale = Vector2(1.0557834, 1.0557834)
+mouse_filter = 2
+theme_override_constants/separation = 10
+alignment = 1
+
+[node name="Corazon1" type="TextureRect" parent="Control/PanelJugador/Vidas" unique_id=108771337]
+custom_minimum_size = Vector2(40, 40)
+layout_mode = 2
+mouse_filter = 2
+texture = ExtResource("2_cg4nn")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="Corazon2" type="TextureRect" parent="Control/PanelJugador/Vidas" unique_id=2073905917]
+custom_minimum_size = Vector2(40, 40)
+layout_mode = 2
+mouse_filter = 2
+texture = ExtResource("2_cg4nn")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="Corazon3" type="TextureRect" parent="Control/PanelJugador/Vidas" unique_id=1598265936]
+custom_minimum_size = Vector2(40, 40)
+layout_mode = 2
+mouse_filter = 2
+texture = ExtResource("2_cg4nn")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="TituloPuntuacion" type="Label" parent="Control/PanelJugador" unique_id=1899843324]
+layout_mode = 0
+offset_left = 91.0
+offset_top = 59.0
+offset_right = 271.0
+offset_bottom = 85.0
+theme_override_colors/font_color = Color(0.3137255, 0.78039217, 0.8745098, 1)
+theme_override_font_sizes/font_size = 20
+text = "PUNTUACIÓN"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Puntuacion" type="Label" parent="Control/PanelJugador" unique_id=335985990]
+layout_mode = 0
+offset_left = 88.0
+offset_top = 81.0
+offset_right = 268.0
+offset_bottom = 123.0
+theme_override_font_sizes/font_size = 30
+text = "000000"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="PanelGemas" type="Panel" parent="Control" unique_id=2128727247]
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.8255208
+anchor_top = -0.072530866
+anchor_right = 0.8489583
+anchor_bottom = 0.044753086
+offset_top = 11.0
+offset_right = 180.0
+offset_bottom = 25.0
+theme_override_styles/panel = SubResource("StyleBoxFlat_fso3w")
+metadata/_edit_use_anchors_ = true
+
+[node name="ContadorGemas" type="Label" parent="Control/PanelGemas" unique_id=2006146430]
+layout_mode = 0
+offset_left = -9.0
+offset_top = 22.0
+offset_right = 171.0
+offset_bottom = 64.0
+theme_override_font_sizes/font_size = 30
+text = "0/5"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Gema" type="TextureRect" parent="Control/PanelGemas" unique_id=2096685277]
+layout_mode = 0
+offset_left = 101.0
+offset_top = -14.0
+offset_right = 426.85034
+offset_bottom = 239.10904
+scale = Vector2(0.43064442, 0.43064442)
+mouse_filter = 2
+texture = ExtResource("3_cg4nn")
+expand_mode = 1
+stretch_mode = 5

@@ -5,15 +5,14 @@
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_tgyps"]
 size = Vector2(485, 473)
 
-[node name="Caja" type="Node2D" unique_id=550186122]
+[node name="Caja" type="StaticBody2D" unique_id=1611090357]
+collision_layer = 2
+collision_mask = 0
 
-[node name="27SinTítulo20261030151047" type="Sprite2D" parent="." unique_id=2092921530]
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=2092921530]
 position = Vector2(-6, -1)
 texture = ExtResource("1_21cwk")
 
-[node name="Area2D" type="Area2D" parent="27SinTítulo20261030151047" unique_id=1999427916]
-position = Vector2(6, 1)
-
-[node name="CollisionShape2D" type="CollisionShape2D" parent="27SinTítulo20261030151047/Area2D" unique_id=1473326559]
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1473326559]
 position = Vector2(-12.5, 5.5)
 shape = SubResource("RectangleShape2D_tgyps")

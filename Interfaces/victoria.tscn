@@ -1,0 +1,184 @@
+[gd_scene format=3 uid="uid://catnefahgfmwe"]
+
+[ext_resource type="Texture2D" uid="uid://0pfmxobn6gfk" path="res://imagenes/Victoria/Fondo.png" id="1_c3as6"]
+[ext_resource type="Script" uid="uid://bjm1a8mijj67a" path="res://Scripts/victoria.gd" id="1_xys1k"]
+[ext_resource type="Texture2D" uid="uid://dxn76by71q5tv" path="res://imagenes/27 sin título_20261021141347.PNG" id="3_l6kjc"]
+[ext_resource type="Texture2D" uid="uid://csyox4mlxc77a" path="res://imagenes/39 sin título_20261210183318.PNG" id="3_xys1k"]
+[ext_resource type="StyleBox" uid="uid://y57vcvx5sgvj" path="res://Interfaces/boton_victoria_normal.tres" id="4_dpr23"]
+[ext_resource type="StyleBox" uid="uid://v8ddrrayegwn" path="res://Interfaces/boton_victoria_pressed.tres" id="5_xys1k"]
+[ext_resource type="StyleBox" uid="uid://d3ghldj38g3v0" path="res://Interfaces/boton_victoria_hover.tres" id="6_ruhdr"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_l6kjc"]
+bg_color = Color(0.023529412, 0.18039216, 0.20392157, 1)
+border_width_left = 4
+border_width_top = 4
+border_width_right = 4
+border_width_bottom = 4
+border_color = Color(0, 0, 0, 1)
+corner_radius_top_left = 12
+corner_radius_top_right = 12
+corner_radius_bottom_right = 12
+corner_radius_bottom_left = 12
+anti_aliasing = false
+
+[node name="Victoria" type="CanvasLayer" unique_id=1794128887]
+process_mode = 3
+layer = 3
+script = ExtResource("1_xys1k")
+ruta_menu_principal = "uid://ch0euaym4e87p"
+
+[node name="Control" type="Control" parent="." unique_id=1855433631]
+texture_filter = 1
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="Fondo" type="TextureRect" parent="Control" unique_id=964141528]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = -7.0
+offset_top = -43.0
+offset_right = 573.13306
+offset_bottom = 395.0
+grow_horizontal = 2
+grow_vertical = 2
+scale = Vector2(0.6752107, 0.6752107)
+mouse_filter = 2
+texture = ExtResource("1_c3as6")
+expand_mode = 1
+stretch_mode = 6
+
+[node name="Titulo" type="Label" parent="Control" unique_id=465586724]
+layout_mode = 0
+offset_left = 134.0
+offset_top = 15.0
+offset_right = 1134.0
+offset_bottom = 103.0
+theme_override_colors/font_color = Color(0.39607844, 0.7647059, 0.25490198, 1)
+theme_override_constants/outline_size = 6
+theme_override_font_sizes/font_size = 64
+text = "¡NIVEL COMPLETADO!"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Mensaje" type="Label" parent="Control" unique_id=2087113546]
+layout_mode = 0
+offset_left = 62.0
+offset_top = 140.0
+offset_right = 862.0
+offset_bottom = 215.0
+theme_override_constants/outline_size = 4
+theme_override_font_sizes/font_size = 26
+text = "Excelente trabajo, desarrollador.
+¡Has corregido los errores!"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Escarabajo" type="TextureRect" parent="Control" unique_id=2090214690]
+layout_mode = 0
+offset_left = -6.0
+offset_top = -23.000008
+offset_right = 144.0
+offset_bottom = 126.99999
+scale = Vector2(2.2188652, 2.2188652)
+mouse_filter = 2
+texture = ExtResource("3_xys1k")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="PanelResultados" type="Panel" parent="Control" unique_id=631477086]
+layout_mode = 0
+offset_left = 226.0
+offset_top = 255.0
+offset_right = 926.0
+offset_bottom = 425.0
+theme_override_styles/panel = SubResource("StyleBoxFlat_l6kjc")
+
+[node name="IconoGema" type="TextureRect" parent="Control/PanelResultados" unique_id=1732130232]
+layout_mode = 0
+offset_left = 580.0
+offset_top = 1.0
+offset_right = 2628.0
+offset_bottom = 1537.0
+scale = Vector2(0.06314052, 0.06314052)
+texture = ExtResource("3_l6kjc")
+
+[node name="TextoFragmentos" type="Label" parent="Control/PanelResultados" unique_id=1150368554]
+layout_mode = 0
+offset_left = 100.0
+offset_top = 25.0
+offset_right = 510.0
+offset_bottom = 80.0
+theme_override_constants/outline_size = 4
+theme_override_font_sizes/font_size = 28
+text = "Fragmentos de datos:"
+vertical_alignment = 1
+
+[node name="Fragmentos" type="Label" parent="Control/PanelResultados" unique_id=535489421]
+layout_mode = 1
+anchors_preset = -1
+anchor_right = 0.56
+anchor_bottom = 0.135
+offset_left = 520.0
+offset_top = 25.0
+offset_right = 278.0
+offset_bottom = 57.05
+theme_override_constants/outline_size = 4
+theme_override_font_sizes/font_size = 28
+text = "6 / 6"
+vertical_alignment = 1
+
+[node name="TextoPuntuacion" type="Label" parent="Control/PanelResultados" unique_id=225506583]
+layout_mode = 0
+offset_left = 100.0
+offset_top = 95.0
+offset_right = 510.0
+offset_bottom = 150.0
+theme_override_constants/outline_size = 4
+theme_override_font_sizes/font_size = 28
+text = "Puntuación:"
+vertical_alignment = 1
+
+[node name="Puntuacion" type="Label" parent="Control/PanelResultados" unique_id=626149468]
+layout_mode = 0
+offset_left = 502.0
+offset_top = 95.0
+offset_right = 652.0
+offset_bottom = 150.0
+theme_override_constants/outline_size = 4
+theme_override_font_sizes/font_size = 28
+text = "	003100"
+vertical_alignment = 1
+
+[node name="Botones" type="VBoxContainer" parent="Control" unique_id=1286808971]
+layout_mode = 0
+offset_left = 326.0
+offset_top = 455.0
+offset_right = 826.0
+offset_bottom = 600.0
+theme_override_constants/separation = 15
+
+[node name="SiguienteNivel" type="Button" parent="Control/Botones" unique_id=30440725]
+custom_minimum_size = Vector2(500, 65)
+layout_mode = 2
+theme_override_colors/font_color = Color(0.39607844, 0.7647059, 0.25490198, 1)
+theme_override_font_sizes/font_size = 30
+theme_override_styles/normal = ExtResource("4_dpr23")
+theme_override_styles/pressed = ExtResource("5_xys1k")
+theme_override_styles/hover = ExtResource("6_ruhdr")
+text = "SIGUIENTE NIVEL"
+
+[node name="MenuPrincipal" type="Button" parent="Control/Botones" unique_id=1833561926]
+custom_minimum_size = Vector2(500, 65)
+layout_mode = 2
+theme_override_colors/font_color = Color(0.39607844, 0.7647059, 0.25490198, 1)
+theme_override_font_sizes/font_size = 30
+theme_override_styles/normal = ExtResource("4_dpr23")
+theme_override_styles/pressed = ExtResource("5_xys1k")
+theme_override_styles/hover = ExtResource("6_ruhdr")
+text = "MENÚ PRINCIPAL"

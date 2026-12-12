@@ -1,40 +1,22 @@
 [gd_scene format=3 uid="uid://cc5l3tssa50kn"]
 
+[ext_resource type="Script" uid="uid://co5iotp3j25xa" path="res://Scripts/escalera.gd" id="1_145jj"]
 [ext_resource type="Texture2D" uid="uid://u871k88w00bp" path="res://imagenes/27 sin título_20261029175158.PNG" id="1_pblh6"]
 
-[sub_resource type="RectangleShape2D" id="RectangleShape2D_tgyps"]
-size = Vector2(115, 18.5)
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_xlpfx"]
+size = Vector2(116, 403)
 
 [node name="Escalera" type="Node2D" unique_id=821784147]
+script = ExtResource("1_145jj")
 
-[node name="27SinTítulo20261029175159" type="Sprite2D" parent="." unique_id=597736477]
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=597736477]
 position = Vector2(5, -5)
 texture = ExtResource("1_pblh6")
 
-[node name="Area2D" type="Area2D" parent="27SinTítulo20261029175159" unique_id=664505384]
-position = Vector2(-6, 6)
+[node name="Area2D" type="Area2D" parent="." unique_id=664505384]
+position = Vector2(-1, 1)
+collision_layer = 16
 
-[node name="CollisionShape2D" type="CollisionShape2D" parent="27SinTítulo20261029175159/Area2D" unique_id=1015414522]
-position = Vector2(-0.5, -154.75)
-shape = SubResource("RectangleShape2D_tgyps")
-one_way_collision = true
-
-[node name="CollisionShape2D2" type="CollisionShape2D" parent="27SinTítulo20261029175159/Area2D" unique_id=1879435088]
-position = Vector2(0, 41)
-shape = SubResource("RectangleShape2D_tgyps")
-one_way_collision = true
-
-[node name="CollisionShape2D5" type="CollisionShape2D" parent="27SinTítulo20261029175159/Area2D" unique_id=944553874]
-position = Vector2(0, 115)
-shape = SubResource("RectangleShape2D_tgyps")
-one_way_collision = true
-
-[node name="CollisionShape2D3" type="CollisionShape2D" parent="27SinTítulo20261029175159/Area2D" unique_id=1868361237]
-position = Vector2(0, -40)
-shape = SubResource("RectangleShape2D_tgyps")
-one_way_collision = true
-
-[node name="CollisionShape2D4" type="CollisionShape2D" parent="27SinTítulo20261029175159/Area2D" unique_id=393294950]
-position = Vector2(0, -101)
-shape = SubResource("RectangleShape2D_tgyps")
-one_way_collision = true
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Area2D" unique_id=760188535]
+position = Vector2(2, -9.5)
+shape = SubResource("RectangleShape2D_xlpfx")

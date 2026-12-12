@@ -1,0 +1,179 @@
+[gd_scene format=3 uid="uid://ch0euaym4e87p"]
+
+[ext_resource type="Script" uid="uid://dnf4flniripvs" path="res://Scripts/menu_principal.gd" id="1_kie32"]
+[ext_resource type="Texture2D" uid="uid://c1bxnkwnggk6d" path="res://imagenes/MenuPrincipal/fondo.png" id="1_oheo2"]
+[ext_resource type="Texture2D" uid="uid://dq20jew2u52ji" path="res://imagenes/GameOver/bug.PNG" id="2_43gyl"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_43gyl"]
+bg_color = Color(0.019607844, 0.039215688, 0.08627451, 1)
+border_width_left = 2
+border_width_top = 2
+border_width_right = 2
+border_width_bottom = 2
+border_color = Color(0.14901961, 0.21960784, 0.29803923, 1)
+corner_radius_top_left = 6
+corner_radius_top_right = 6
+corner_radius_bottom_right = 6
+corner_radius_bottom_left = 6
+anti_aliasing = false
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_kie32"]
+bg_color = Color(0.0627451, 0.1764706, 0.23921569, 1)
+border_width_left = 3
+border_width_top = 3
+border_width_right = 3
+border_width_bottom = 3
+border_color = Color(0.28627452, 0.77254903, 0.85882354, 1)
+corner_radius_top_left = 6
+corner_radius_top_right = 6
+corner_radius_bottom_right = 6
+corner_radius_bottom_left = 6
+anti_aliasing = false
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_31s5k"]
+bg_color = Color(0.03529412, 0.10980392, 0.16862746, 1)
+border_width_left = 3
+border_width_top = 3
+border_width_right = 3
+border_width_bottom = 3
+border_color = Color(0.28627452, 0.77254903, 0.85882354, 1)
+corner_radius_top_left = 6
+corner_radius_top_right = 6
+corner_radius_bottom_right = 6
+corner_radius_bottom_left = 6
+anti_aliasing = false
+
+[node name="MenuPrincipal" type="Control" unique_id=394960131]
+process_mode = 3
+texture_filter = 1
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_kie32")
+ruta_nivel_1 = "uid://b34n5vbr86mmp"
+
+[node name="Fondo" type="TextureRect" parent="." unique_id=146541345]
+layout_mode = 0
+offset_right = 40.0
+offset_bottom = 40.0
+scale = Vector2(0.6922386, 0.6922386)
+mouse_filter = 2
+texture = ExtResource("1_oheo2")
+stretch_mode = 6
+
+[node name="TituloBug" type="Label" parent="." unique_id=1697978724]
+layout_mode = 0
+offset_left = 326.0
+offset_top = 20.0
+offset_right = 706.0
+offset_bottom = 140.0
+theme_override_colors/font_color = Color(1, 0.52156866, 0.16078432, 1)
+theme_override_constants/outline_size = 8
+theme_override_font_sizes/font_size = 120
+text = "BUG"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="TituloHunter" type="Label" parent="." unique_id=1153648622]
+layout_mode = 0
+offset_left = 191.0
+offset_top = 117.0
+offset_right = 991.0
+offset_bottom = 282.0
+theme_override_colors/font_color = Color(0.28627452, 0.77254903, 0.85882354, 1)
+theme_override_constants/outline_size = 8
+theme_override_font_sizes/font_size = 120
+text = "HUNTER"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Escarabajo" type="TextureRect" parent="." unique_id=1702887525]
+layout_mode = 0
+offset_left = 674.0
+offset_top = -23.0
+offset_right = 1706.0
+offset_bottom = 1257.0
+scale = Vector2(0.15113537, 0.15113537)
+mouse_filter = 2
+texture = ExtResource("2_43gyl")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="Subtitulo" type="Label" parent="." unique_id=1975795521]
+layout_mode = 0
+offset_left = 176.0
+offset_top = 265.0
+offset_right = 976.0
+offset_bottom = 310.0
+theme_override_colors/font_color = Color(0.7058824, 0.5058824, 0.80784315, 1)
+theme_override_font_sizes/font_size = 40
+text = "OPERACIÓN CÓDIGO"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Botones" type="VBoxContainer" parent="." unique_id=587891211]
+layout_mode = 0
+offset_left = 326.0
+offset_top = 340.0
+offset_right = 826.0
+offset_bottom = 598.0
+theme_override_constants/separation = 6
+
+[node name="IniciarJuego" type="Button" parent="Botones" unique_id=845302448]
+custom_minimum_size = Vector2(500, 60)
+layout_mode = 2
+mouse_default_cursor_shape = 2
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_colors/font_focus_color = Color(0.28627452, 0.77254903, 0.85882354, 1)
+theme_override_colors/font_pressed_color = Color(0.28627452, 0.77254903, 0.85882354, 1)
+theme_override_colors/font_hover_color = Color(0.28627452, 0.77254903, 0.85882354, 1)
+theme_override_font_sizes/font_size = 30
+theme_override_styles/normal = SubResource("StyleBoxFlat_43gyl")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_kie32")
+theme_override_styles/hover = SubResource("StyleBoxFlat_31s5k")
+text = "INICIAR JUEGO"
+
+[node name="Opciones" type="Button" parent="Botones" unique_id=1574297863]
+custom_minimum_size = Vector2(500, 60)
+layout_mode = 2
+mouse_default_cursor_shape = 2
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_colors/font_focus_color = Color(0.28627452, 0.77254903, 0.85882354, 1)
+theme_override_colors/font_pressed_color = Color(0.28627452, 0.77254903, 0.85882354, 1)
+theme_override_colors/font_hover_color = Color(0.28627452, 0.77254903, 0.85882354, 1)
+theme_override_font_sizes/font_size = 30
+theme_override_styles/normal = SubResource("StyleBoxFlat_43gyl")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_kie32")
+theme_override_styles/hover = SubResource("StyleBoxFlat_31s5k")
+text = "OPCIONES"
+
+[node name="Creditos" type="Button" parent="Botones" unique_id=1407935135]
+custom_minimum_size = Vector2(500, 60)
+layout_mode = 2
+mouse_default_cursor_shape = 2
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_colors/font_focus_color = Color(0.28627452, 0.77254903, 0.85882354, 1)
+theme_override_colors/font_pressed_color = Color(0.28627452, 0.77254903, 0.85882354, 1)
+theme_override_colors/font_hover_color = Color(0.28627452, 0.77254903, 0.85882354, 1)
+theme_override_font_sizes/font_size = 30
+theme_override_styles/normal = SubResource("StyleBoxFlat_43gyl")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_kie32")
+theme_override_styles/hover = SubResource("StyleBoxFlat_31s5k")
+text = "CREDITOS"
+
+[node name="Salir" type="Button" parent="Botones" unique_id=2073758756]
+custom_minimum_size = Vector2(500, 60)
+layout_mode = 2
+mouse_default_cursor_shape = 2
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_colors/font_focus_color = Color(0.28627452, 0.77254903, 0.85882354, 1)
+theme_override_colors/font_pressed_color = Color(0.28627452, 0.77254903, 0.85882354, 1)
+theme_override_colors/font_hover_color = Color(0.28627452, 0.77254903, 0.85882354, 1)
+theme_override_font_sizes/font_size = 30
+theme_override_styles/normal = SubResource("StyleBoxFlat_43gyl")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_kie32")
+theme_override_styles/hover = SubResource("StyleBoxFlat_31s5k")
+text = "SALIR"

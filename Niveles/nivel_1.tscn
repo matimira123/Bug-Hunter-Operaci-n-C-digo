@@ -1,29 +1,43 @@
 [gd_scene format=3 uid="uid://b34n5vbr86mmp"]
 
-[ext_resource type="Texture2D" uid="uid://bqypk2f0ul7mv" path="res://imagenes/38 sin título_20261125132601.PNG" id="1_gnf1b"]
+[ext_resource type="Script" uid="uid://xx0fa372bw2x" path="res://Scripts/nivel.gd" id="1_wsubd"]
 [ext_resource type="PackedScene" uid="uid://chdhchv7wccd4" path="res://Objetos/plataforma_de.tscn" id="2_ijush"]
+[ext_resource type="Texture2D" uid="uid://cdwo6vl22so1j" path="res://imagenes/fondonivel1.png" id="2_p540d"]
 [ext_resource type="PackedScene" uid="uid://drr8l8hjr1e00" path="res://Objetos/plataforma_alta.tscn" id="3_hpks4"]
 [ext_resource type="PackedScene" uid="uid://cn67g3x83na2y" path="res://Objetos/plataforma_iz.tscn" id="4_rhy5s"]
 [ext_resource type="PackedScene" uid="uid://l1is8jgte731" path="res://Objetos/plataforma.tscn" id="5_yx6ie"]
-[ext_resource type="PackedScene" uid="uid://dwwjrlllo7dl4" path="res://Objetos/puerta_cerrada.tscn" id="6_ssm0c"]
 [ext_resource type="PackedScene" uid="uid://iayxdpdngso8" path="res://Objetos/monitor.tscn" id="7_4r1lh"]
 [ext_resource type="PackedScene" uid="uid://b56568dfgawe4" path="res://Objetos/gema.tscn" id="8_5drqo"]
 [ext_resource type="PackedScene" uid="uid://b3a1xf3gq7ll5" path="res://Personajes/liam.tscn" id="9_m401e"]
-[ext_resource type="PackedScene" uid="uid://cu850ai46dxuu" path="res://Objetos/caja.tscn" id="10_5drqo"]
+[ext_resource type="PackedScene" uid="uid://c6hk50iny2enl" path="res://Objetos/plataforma_larga.tscn" id="11_akywv"]
+[ext_resource type="PackedScene" uid="uid://cc5l3tssa50kn" path="res://Objetos/escalera.tscn" id="12_wsubd"]
+[ext_resource type="PackedScene" uid="uid://0svm53ywoajg" path="res://Interfaces/hud.tscn" id="14_7q7xn"]
+[ext_resource type="Script" uid="uid://du2b5m364ibec" path="res://Niveles/controlador_nivel.gd" id="14_irsbd"]
+[ext_resource type="Script" uid="uid://dixvytfhekltv" path="res://Niveles/zona_vacio.gd" id="15_irsbd"]
+[ext_resource type="PackedScene" uid="uid://bp73veoqwhmc4" path="res://Objetos/puerta.tscn" id="16_2yoon"]
+[ext_resource type="Texture2D" uid="uid://deqkvv4jyifnv" path="res://imagenes/27 sin título_20261030104703.PNG" id="16_p540d"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_tgyps"]
+size = Vector2(97735330, 615904100)
 
 [node name="Nivel1" type="Node2D" unique_id=1500753051]
+script = ExtResource("1_wsubd")
 
-[node name="Fondo" type="Sprite2D" parent="." unique_id=1272198953]
-position = Vector2(578, 324)
-scale = Vector2(0.5673828, 0.42187503)
-texture = ExtResource("1_gnf1b")
+[node name="Fondonivel1" type="Sprite2D" parent="." unique_id=213981404]
+position = Vector2(577, 323)
+scale = Vector2(0.68912387, 0.68912387)
+texture = ExtResource("2_p540d")
 
 [node name="Plataforma_De2" parent="." unique_id=300200767 instance=ExtResource("2_ijush")]
 position = Vector2(780.99994, 643)
 scale = Vector2(0.5846856, 0.5846856)
 
 [node name="Plataforma_De" parent="." unique_id=1915986174 instance=ExtResource("2_ijush")]
-position = Vector2(1079, 545)
+position = Vector2(1079.9999, 557)
+scale = Vector2(0.665901, 0.665901)
+
+[node name="Plataforma_De3" parent="." unique_id=594939767 instance=ExtResource("2_ijush")]
+position = Vector2(1073, 522)
 scale = Vector2(0.665901, 0.665901)
 
 [node name="Plataforma_alta" parent="." unique_id=2034738035 instance=ExtResource("3_hpks4")]
@@ -35,45 +49,105 @@ position = Vector2(170, 570)
 scale = Vector2(0.71463275, 0.71463275)
 
 [node name="Plataforma" parent="." unique_id=86404564 instance=ExtResource("5_yx6ie")]
-position = Vector2(742, 408.00003)
+position = Vector2(797, 296.00006)
 scale = Vector2(0.4292001, 0.4292001)
 
 [node name="Plataforma_alta2" parent="." unique_id=537038169 instance=ExtResource("3_hpks4")]
-position = Vector2(941.00006, 443)
+position = Vector2(936, 419.00003)
 scale = Vector2(0.5929067, 0.5929067)
 
-[node name="PuertaCerrada" parent="." unique_id=268341444 instance=ExtResource("6_ssm0c")]
-position = Vector2(1088.0001, 406.00003)
-scale = Vector2(0.66684276, 0.66684276)
-
 [node name="Monitor" parent="." unique_id=1587738585 instance=ExtResource("7_4r1lh")]
-position = Vector2(165.00002, 450.00003)
+position = Vector2(190.00002, 453.00003)
 scale = Vector2(0.3896308, 0.3896308)
+pregunta = "Corrige el operador para que ambas condiciones sean obligatorias."
+codigo_desafio = "usuario_activo = True, permiso_admin = False
+if usuario_activo or permiso_admin:
+    print(\"Acceso autorizado\")"
+texto_opcion_1 = "and"
+texto_opcion_2 = "not"
+texto_opcion_3 = "=="
+opcion_correcta = 1
+
+[node name="Monitor2" parent="." unique_id=369726187 instance=ExtResource("7_4r1lh")]
+position = Vector2(81.00001, 223.00002)
+scale = Vector2(0.3896308, 0.3896308)
+tipo_desafio = 1
+titulo_desafio = "DESAFÍO 02"
+pregunta = "El sistema intenta recuperar el último elemento de una lista, pero genera un error de índice. Completa la expresión para corregirlo."
+codigo_desafio = "registros = [120, 240, 360, 480]
+indice = len(registros) - ___
+print(registros[indice])"
+codigo_correcto = "1"
 
 [node name="Gema" parent="." unique_id=505061935 instance=ExtResource("8_5drqo")]
 position = Vector2(568, 439)
 scale = Vector2(0.1616976, 0.15069398)
 
 [node name="Gema2" parent="." unique_id=894387738 instance=ExtResource("8_5drqo")]
-position = Vector2(746, 344.99997)
+position = Vector2(801, 233)
 scale = Vector2(0.1616976, 0.15069398)
 
 [node name="Gema3" parent="." unique_id=736873615 instance=ExtResource("8_5drqo")]
-position = Vector2(847, 561)
+position = Vector2(776, 552)
 scale = Vector2(0.1616977, 0.15069407)
 
 [node name="Gema4" parent="." unique_id=6969811 instance=ExtResource("8_5drqo")]
-position = Vector2(946, 365)
+position = Vector2(941, 340)
 scale = Vector2(0.1616976, 0.15069398)
 
 [node name="Gema5" parent="." unique_id=1162628818 instance=ExtResource("8_5drqo")]
-position = Vector2(291, 475)
+position = Vector2(118, 471)
 scale = Vector2(0.1616976, 0.15069398)
 
-[node name="Liam" parent="." unique_id=2015636327 instance=ExtResource("9_m401e")]
+[node name="Gema6" parent="." unique_id=2022501772 instance=ExtResource("8_5drqo")]
+position = Vector2(190, 243)
+scale = Vector2(0.1616976, 0.15069398)
+
+[node name="Plataforma_Larga" parent="." unique_id=1705117089 instance=ExtResource("11_akywv")]
+position = Vector2(120, 303.99997)
+scale = Vector2(0.5062318, 0.5062318)
+
+[node name="Escalera" parent="." unique_id=821784147 instance=ExtResource("12_wsubd")]
+position = Vector2(277, 394)
+scale = Vector2(0.58401024, 0.58401024)
+
+[node name="HUD" parent="." unique_id=93565997 instance=ExtResource("14_7q7xn")]
+
+[node name="ControladorNivel" type="Node" parent="." unique_id=621459405 node_paths=PackedStringArray("liam", "puerta")]
+script = ExtResource("14_irsbd")
+liam = NodePath("Liam")
+puerta = NodePath("Puerta")
+ruta_siguiente_nivel = "uid://chkctsqfira4d"
+
+[node name="Liam" parent="ControladorNivel" unique_id=2015636327 instance=ExtResource("9_m401e")]
 position = Vector2(38, 447)
 scale = Vector2(0.4813698, 0.4813698)
 
-[node name="Caja" parent="." unique_id=550186122 instance=ExtResource("10_5drqo")]
-position = Vector2(759, 565)
-scale = Vector2(0.118181944, 0.118181944)
+[node name="Camera2D" parent="ControladorNivel/Liam" index="1" unique_id=257143393]
+limit_left = 0
+limit_top = 0
+limit_right = 1160
+limit_bottom = 650
+
+[node name="Puerta" parent="ControladorNivel" unique_id=357013666 instance=ExtResource("16_2yoon")]
+position = Vector2(1087, 388.00003)
+scale = Vector2(0.5794573, 0.5794573)
+
+[node name="ZonaVacio" type="Area2D" parent="." unique_id=4983601]
+position = Vector2(323, 700)
+scale = Vector2(0.26394296, -0.008602917)
+collision_layer = 0
+monitorable = false
+script = ExtResource("15_irsbd")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="ZonaVacio" unique_id=2042877349]
+position = Vector2(1379.0859, -8834.211)
+scale = Vector2(0.00010559552, -2.2891818e-05)
+shape = SubResource("RectangleShape2D_tgyps")
+
+[node name="27SinTítulo20261030104703" type="Sprite2D" parent="." unique_id=315019003]
+position = Vector2(1085, 280)
+scale = Vector2(0.65677, 0.65677)
+texture = ExtResource("16_p540d")
+
+[editable path="ControladorNivel/Liam"]

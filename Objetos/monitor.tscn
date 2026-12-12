@@ -1,17 +1,32 @@
 [gd_scene format=3 uid="uid://iayxdpdngso8"]
 
 [ext_resource type="Texture2D" uid="uid://twucy8y341sx" path="res://imagenes/27 sin título_20261029174944.PNG" id="1_7i0eh"]
+[ext_resource type="Script" uid="uid://bjm00h845w70r" path="res://Objetos/monitor.gd" id="1_8xsqj"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_tgyps"]
 size = Vector2(246, 281)
 
 [node name="Monitor" type="Node2D" unique_id=1587738585]
+script = ExtResource("1_8xsqj")
 
-[node name="27SinTítulo20261029174944" type="Sprite2D" parent="." unique_id=280443565]
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=280443565]
 texture = ExtResource("1_7i0eh")
 
-[node name="Area2D" type="Area2D" parent="27SinTítulo20261029174944" unique_id=1048946789]
+[node name="Area2D" type="Area2D" parent="." unique_id=1048946789]
+collision_layer = 0
 
-[node name="CollisionShape2D" type="CollisionShape2D" parent="27SinTítulo20261029174944/Area2D" unique_id=879977144]
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Area2D" unique_id=879977144]
 position = Vector2(-4, 3)
 shape = SubResource("RectangleShape2D_tgyps")
+
+[node name="Indicacion" type="Label" parent="." unique_id=2046471512]
+z_index = 5
+offset_left = -184.0
+offset_top = -220.0
+offset_right = 186.0
+offset_bottom = -181.0
+theme_override_constants/outline_size = 5
+theme_override_font_sizes/font_size = 30
+text = "Presiona E para interactuar"
+horizontal_alignment = 1
+vertical_alignment = 1

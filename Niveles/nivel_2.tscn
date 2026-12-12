@@ -1,0 +1,194 @@
+[gd_scene format=3 uid="uid://chkctsqfira4d"]
+
+[ext_resource type="Script" uid="uid://xx0fa372bw2x" path="res://Scripts/nivel.gd" id="1_8ymda"]
+[ext_resource type="Texture2D" uid="uid://b7w1ebd3v4dju" path="res://imagenes/fondonivel2.png" id="2_7wf5h"]
+[ext_resource type="PackedScene" uid="uid://chdhchv7wccd4" path="res://Objetos/plataforma_de.tscn" id="3_8k8yc"]
+[ext_resource type="PackedScene" uid="uid://drr8l8hjr1e00" path="res://Objetos/plataforma_alta.tscn" id="4_5umnv"]
+[ext_resource type="PackedScene" uid="uid://cn67g3x83na2y" path="res://Objetos/plataforma_iz.tscn" id="5_iuawo"]
+[ext_resource type="PackedScene" uid="uid://l1is8jgte731" path="res://Objetos/plataforma.tscn" id="6_8mmtl"]
+[ext_resource type="PackedScene" uid="uid://iayxdpdngso8" path="res://Objetos/monitor.tscn" id="7_km824"]
+[ext_resource type="PackedScene" uid="uid://b56568dfgawe4" path="res://Objetos/gema.tscn" id="8_maqth"]
+[ext_resource type="PackedScene" uid="uid://c6hk50iny2enl" path="res://Objetos/plataforma_larga.tscn" id="9_wulev"]
+[ext_resource type="PackedScene" uid="uid://cc5l3tssa50kn" path="res://Objetos/escalera.tscn" id="10_o7sk5"]
+[ext_resource type="PackedScene" uid="uid://0svm53ywoajg" path="res://Interfaces/hud.tscn" id="11_lt787"]
+[ext_resource type="Script" uid="uid://du2b5m364ibec" path="res://Niveles/controlador_nivel.gd" id="12_ixq2t"]
+[ext_resource type="PackedScene" uid="uid://ckpj5cee441pt" path="res://Objetos/puerta_abierta.tscn" id="13_c7pge"]
+[ext_resource type="PackedScene" uid="uid://b3a1xf3gq7ll5" path="res://Personajes/liam.tscn" id="13_xdws3"]
+[ext_resource type="PackedScene" uid="uid://bp73veoqwhmc4" path="res://Objetos/puerta.tscn" id="14_yve6b"]
+[ext_resource type="Script" uid="uid://dixvytfhekltv" path="res://Niveles/zona_vacio.gd" id="15_i1ihi"]
+[ext_resource type="Texture2D" uid="uid://deqkvv4jyifnv" path="res://imagenes/27 sin título_20261030104703.PNG" id="16_ellgn"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_tgyps"]
+size = Vector2(97735330, 615904100)
+
+[node name="Nivel2" type="Node2D" unique_id=1500753051]
+script = ExtResource("1_8ymda")
+
+[node name="Fondonivel2" type="Sprite2D" parent="." unique_id=1402745146]
+position = Vector2(576.1807, 324)
+scale = Vector2(0.6892113, 0.6870351)
+texture = ExtResource("2_7wf5h")
+
+[node name="Monitor" parent="." unique_id=1587738585 instance=ExtResource("7_km824")]
+position = Vector2(97.000015, 308.00003)
+scale = Vector2(0.3896308, 0.3896308)
+titulo_desafio = "DESAFÍO 03"
+pregunta = "El sistema falla cuando no existen registros procesados. Selecciona la condición que evita una división entre cero."
+codigo_desafio = "total = 150, cantidad: = 0
+if __:
+promedio = total / cantidad, print(promedio)
+else:
+print(\"sin registros\")"
+texto_opcion_1 = "cantidad >= 0"
+texto_opcion_2 = "total != 0"
+texto_opcion_3 = "cantidad != 0"
+opcion_correcta = 3
+codigo_correcto = "1"
+
+[node name="Monitor3" parent="." unique_id=977747779 instance=ExtResource("7_km824")]
+position = Vector2(1077, 497)
+scale = Vector2(0.3896308, 0.3896308)
+titulo_desafio = "DESAFÍO 05"
+pregunta = "La función de búsqueda puede devolver None cuando un usuario no existe. Selecciona la condición que evita acceder a sus datos cuando no ha sido encontrado."
+codigo_desafio = "usuario = buscar_usuario(105)
+if ___:
+    print(usuario[\"nombre\"])
+else:
+    print(\"Usuario no encontrado\")"
+texto_opcion_1 = "usuario[\"nombre\"] != None"
+texto_opcion_2 = "usuario is not None"
+texto_opcion_3 = "usuario is None"
+
+[node name="Monitor2" parent="." unique_id=369726187 instance=ExtResource("7_km824")]
+position = Vector2(77.00001, 503)
+scale = Vector2(0.3896308, 0.3896308)
+tipo_desafio = 1
+titulo_desafio = "DESAFÍO 04"
+pregunta = "El proceso debe ejecutar exactamente cinco iteraciones, pero nunca termina. Completa la instrucción que actualiza el contador."
+codigo_desafio = "intentos = 0
+while intentos < 5:
+    print(\"Procesando datos\")
+    intentos ___ 1"
+codigo_correcto = "+="
+
+[node name="Gema" parent="." unique_id=505061935 instance=ExtResource("8_maqth")]
+position = Vector2(189, 328.99997)
+scale = Vector2(0.1616976, 0.15069398)
+
+[node name="Gema2" parent="." unique_id=894387738 instance=ExtResource("8_maqth")]
+position = Vector2(798, 329)
+scale = Vector2(0.1616976, 0.15069398)
+
+[node name="Gema3" parent="." unique_id=736873615 instance=ExtResource("8_maqth")]
+position = Vector2(428.00003, 222)
+scale = Vector2(0.1616977, 0.15069407)
+
+[node name="Gema4" parent="." unique_id=6969811 instance=ExtResource("8_maqth")]
+position = Vector2(945, 175)
+scale = Vector2(0.1616976, 0.15069398)
+
+[node name="Gema5" parent="." unique_id=1162628818 instance=ExtResource("8_maqth")]
+position = Vector2(184, 519)
+scale = Vector2(0.1616976, 0.15069398)
+
+[node name="Gema6" parent="." unique_id=2022501772 instance=ExtResource("8_maqth")]
+position = Vector2(726, 513)
+scale = Vector2(0.1616976, 0.15069398)
+
+[node name="Gema7" parent="." unique_id=345415450 instance=ExtResource("8_maqth")]
+position = Vector2(1046, 331.99997)
+scale = Vector2(0.1616976, 0.15069398)
+
+[node name="Plataforma_Larga" parent="." unique_id=1705117089 instance=ExtResource("9_wulev")]
+position = Vector2(120, 189.99998)
+scale = Vector2(0.5062318, 0.5062318)
+
+[node name="Plataforma_Larga2" parent="." unique_id=1815483620 instance=ExtResource("9_wulev")]
+position = Vector2(120, 388)
+scale = Vector2(0.5062318, 0.5062318)
+
+[node name="Plataforma_Larga4" parent="." unique_id=43673631 instance=ExtResource("9_wulev")]
+position = Vector2(1077, 402)
+scale = Vector2(0.5062318, 0.5062318)
+
+[node name="Plataforma_Larga3" parent="." unique_id=2145955280 instance=ExtResource("9_wulev")]
+position = Vector2(1037, 240)
+scale = Vector2(0.5062318, 0.5062318)
+
+[node name="Escalera" parent="." unique_id=821784147 instance=ExtResource("10_o7sk5")]
+position = Vector2(278, 469)
+scale = Vector2(0.58401024, 0.58401024)
+
+[node name="Escalera2" parent="." unique_id=562161889 instance=ExtResource("10_o7sk5")]
+position = Vector2(922, 497)
+scale = Vector2(0.58401024, 0.58401024)
+
+[node name="HUD" parent="." unique_id=93565997 instance=ExtResource("11_lt787")]
+
+[node name="ControladorNivel" type="Node" parent="." unique_id=621459405 node_paths=PackedStringArray("liam", "puerta")]
+script = ExtResource("12_ixq2t")
+liam = NodePath("Liam")
+puerta = NodePath("Puerta")
+
+[node name="Liam" parent="ControladorNivel" unique_id=2015636327 instance=ExtResource("13_xdws3")]
+position = Vector2(198, 113)
+scale = Vector2(0.4813698, 0.4813698)
+
+[node name="Camera2D" parent="ControladorNivel/Liam" index="1" unique_id=257143393]
+limit_left = 0
+limit_top = 0
+limit_right = 1160
+limit_bottom = 650
+
+[node name="Puerta" parent="ControladorNivel" unique_id=357013666 instance=ExtResource("14_yve6b")]
+position = Vector2(1072, 135)
+scale = Vector2(0.5794573, 0.5794573)
+
+[node name="ZonaVacio" type="Area2D" parent="." unique_id=4983601]
+position = Vector2(323, 700)
+scale = Vector2(0.26394296, -0.008602917)
+collision_layer = 0
+monitorable = false
+script = ExtResource("15_i1ihi")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="ZonaVacio" unique_id=2042877349]
+position = Vector2(1379.0859, -8834.211)
+scale = Vector2(0.00010559552, -2.2891818e-05)
+shape = SubResource("RectangleShape2D_tgyps")
+
+[node name="27SinTítulo20261030104703" type="Sprite2D" parent="." unique_id=315019003]
+position = Vector2(1077, 23)
+scale = Vector2(0.65677, 0.65677)
+texture = ExtResource("16_ellgn")
+
+[node name="PuertaAbierta" parent="." unique_id=736802448 instance=ExtResource("13_c7pge")]
+position = Vector2(77, 84.00001)
+scale = Vector2(0.6556775, 0.6556775)
+
+[node name="PlataformaIz" parent="." unique_id=1623704283 instance=ExtResource("5_iuawo")]
+position = Vector2(162, 622)
+scale = Vector2(0.7197386, 0.7197386)
+
+[node name="Plataforma" parent="." unique_id=487665884 instance=ExtResource("6_8mmtl")]
+position = Vector2(428, 271)
+scale = Vector2(0.29950213, 0.29950213)
+
+[node name="Plataforma2" parent="." unique_id=485143495 instance=ExtResource("6_8mmtl")]
+position = Vector2(687, 248)
+scale = Vector2(0.29950213, 0.29950213)
+
+[node name="Plataforma3" parent="." unique_id=77756519 instance=ExtResource("6_8mmtl")]
+position = Vector2(797.99994, 387)
+scale = Vector2(0.29950213, 0.29950213)
+
+[node name="Plataforma_alta" parent="." unique_id=1660226492 instance=ExtResource("4_5umnv")]
+position = Vector2(500, 622)
+
+[node name="Plataforma_alta2" parent="." unique_id=1296661767 instance=ExtResource("4_5umnv")]
+position = Vector2(717, 622)
+
+[node name="Plataforma_De" parent="." unique_id=594939767 instance=ExtResource("3_8k8yc")]
+position = Vector2(1046, 614)
+scale = Vector2(0.67482805, 0.67482805)
+
+[editable path="ControladorNivel/Liam"]

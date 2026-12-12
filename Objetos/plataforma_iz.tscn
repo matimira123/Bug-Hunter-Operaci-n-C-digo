@@ -5,15 +5,15 @@
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_tgyps"]
 size = Vector2(2004.152, 809.05316)
 
-[node name="PlataformaIz" type="Node2D" unique_id=867222633]
+[node name="PlataformaIz" type="StaticBody2D" unique_id=1623704283]
+collision_layer = 2
+collision_mask = 0
 
-[node name="31SinTítulo20261125131520" type="Sprite2D" parent="." unique_id=1387234221]
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1387234221]
 scale = Vector2(0.24349436, 0.24349436)
 texture = ExtResource("1_d4co6")
 
-[node name="Area2D" type="Area2D" parent="31SinTítulo20261125131520" unique_id=1797541774]
-
-[node name="CollisionShape2D" type="CollisionShape2D" parent="31SinTítulo20261125131520/Area2D" unique_id=1751588321]
-position = Vector2(4.1070437, 47.228916)
-scale = Vector2(1.000001, 1.000001)
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1751588321]
+position = Vector2(1.000042, 11.499975)
+scale = Vector2(0.2434946, 0.2434946)
 shape = SubResource("RectangleShape2D_tgyps")
